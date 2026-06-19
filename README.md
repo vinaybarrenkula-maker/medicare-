@@ -1,14 +1,14 @@
-# 🏥 MediCare+ — Hospital Management System
+# 🏥 Book a Doctor — Healthcare Booking System
 
 <div align="center">
 
-![MediCare+](https://img.shields.io/badge/MediCare+-Hospital%20Management-06b6d4?style=for-the-badge&logo=heart&logoColor=white)
+![Book a Doctor](https://img.shields.io/badge/Book_a_Doctor-Hospital%20Management-06b6d4?style=for-the-badge&logo=heart&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-v4-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**A full-stack, commercial-grade hospital management system** with role-based dashboards for Admins, Doctors, and Patients. Features secure JWT authentication, appointment management, prescription handling, analytics, and responsive design.
+**A full-stack, commercial-grade healthcare booking system** with role-based dashboards for Admins, Doctors, and Patients. Features secure JWT authentication, appointment management, secure document uploads (reports/prescriptions), admin doctor approval, analytics, and responsive design using Tailwind CSS.
 
 </div>
 
@@ -34,7 +34,7 @@
 
 ## 📌 Overview
 
-**MediCare+** is a comprehensive hospital management solution designed to streamline medical operations and improve patient care. The system supports three main roles:
+**Book a Doctor** is a comprehensive healthcare booking solution designed to streamline medical operations and improve patient care. The system supports three main roles:
 
 - **👨‍💼 Admins**: System management, user registration, analytics, and reporting
 - **👨‍⚕️ Doctors**: Profile management, appointment scheduling, and prescription issuance  
@@ -49,10 +49,12 @@ Built with modern web technologies, the application ensures secure authenticatio
 | Feature | Description |
 |---|---|
 | 🔐 **Role-Based Authentication** | Separate secure dashboards for Admin, Doctor, and Patient with JWT tokens |
+| 🛡️ **Admin Doctor Approval** | Admins must verify and approve doctors before they can use the platform |
 | 📅 **Appointment Management** | Book, filter, update status, delete appointments with calendar view |
 | 👨‍⚕️ **Doctor Management** | Search by name/specialization, full CRUD, profile management |
 | 🧑‍🤝‍🧑 **Patient Management** | Search, view medical history, blood group, contacts, vitals tracking |
 | 💊 **Prescription Management** | Add medicines with dosage/duration, view/manage records, PDF export |
+| 📄 **Secure Document Upload** | Securely upload and manage patient medical reports and digital prescriptions |
 | 📧 **Email Notifications** | Automated email on appointment booking via Nodemailer |
 | 📊 **Analytics Dashboard** | Charts for appointment trends, doctor distribution, system analytics |
 | 🌙 **Dark/Light Mode** | System-wide theme toggle with persistent user preference |
